@@ -1,0 +1,26 @@
+[
+  {
+    "name": "TypeScript",
+    "fullName": "microsoft/TypeScript",
+    "description": "TypeScript is a strongly typed programming language that builds on JavaScript.",
+    "url": "https://github.com/microsoft/TypeScript",
+    "starredAt": "2025-11-18",
+    "language": "TypeScript"
+  },
+  {
+    "name": "Next.js",
+    "fullName": "vercel/next.js",
+    "description": "The React framework for the web.",
+    "url": "https://github.com/vercel/next.js",
+    "starredAt": "2025-10-04",
+    "language": "JavaScript"
+  },
+  {
+    "name": "CPython",
+    "fullName": "python/cpython",
+    "description": "The Python programming language.",
+    "url": "https://github.com/python/cpython",
+    "starredAt": "2025-08-22",
+    "language": "Python"
+  }
+]
